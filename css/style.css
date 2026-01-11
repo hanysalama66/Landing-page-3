@@ -3,6 +3,7 @@
   height: 1204px;
   opacity: 1;
   background-color: #ffffff;
+  margin: 50px;
 }
 h1 {
   color: black;
@@ -16,11 +17,10 @@ h1 {
   line-height: 80px;
 }
 p {
-  width: 526px;
-  height: 174px;
-  color: rgb(11, 11, 11);
-  padding: 0 0 65px 0;
-  margin: -52px 0 0 50%;
+     width: 526px;
+    height: 174px;
+    color: rgb(11, 11, 11);
+    margin: -93px 0 0 27%;
 }
 a {
   color: rgb(244, 251, 251);
@@ -29,12 +29,14 @@ a {
   width: 157px;
   height: 50px;
   padding: 16px 32px 16px 32px;
-  margin: 0 0 0 51%;
+  margin: 0 0 0 28%;
   font-size: 20px;
   font-weight: 900;
 }
 img {
-  margin-top: 15%;
-  width: 100%;
-  height: calc(100%-25%);
+    margin-top: 2%;
+    width: 100%;
+    height: calc(100% - 25%);
+ 
+
 }
